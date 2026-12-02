@@ -20,7 +20,7 @@ const questions = [
     question: 'Как пользоваться аккордеоном с клавиатуры?',
     answer:
       'Нажмите Tab, чтобы выбрать вопрос, затем Enter или пробел, чтобы открыть ответ.',
-  },  
+  },
 ];
 
 function FaqItem({item, isOpen, onToggle}) {
